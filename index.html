@@ -8,10 +8,8 @@
     <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     <style>
         :root {
-            --primary: #38bdf8;
-            --accent: #0284c7;
-            --pastel-blue: #e0f2fe;
-            --text-blue: #0369a1;
+            --primary: #ff6b81;
+            --accent: #ff4757;
         }
 
         * {
@@ -48,7 +46,7 @@
         /* ----- หน้า 1: หน้าเล่นเกม ----- */
         #game-page {
             padding: 25px 20px;
-            background: linear-gradient(135deg, #f0f9ff 0%, #e0f2fe 100%);
+            background: linear-gradient(135deg, #fff5f5 0%, #ffe3e3 100%);
             height: 100%;
             display: flex;
             flex-direction: column;
@@ -64,7 +62,7 @@
 
         .header-title h1 {
             font-size: 26px;
-            color: var(--text-blue);
+            color: var(--accent);
             font-weight: 800;
             text-shadow: 1px 1px 0px #fff;
         }
@@ -87,11 +85,11 @@
             background: #fff;
             border-radius: 20px;
             padding: 12px;
-            box-shadow: 0 8px 18px rgba(2, 132, 199, 0.08);
+            box-shadow: 0 8px 18px rgba(0,0,0,0.06);
             text-align: center;
             cursor: pointer;
             transition: transform 0.2s, box-shadow 0.2s;
-            border: 2px solid #bae6fd;
+            border: 2px solid #ffccd5;
             display: flex;
             flex-direction: column;
             align-items: center;
@@ -104,13 +102,13 @@
         .card-thumb {
             width: 100%;
             aspect-ratio: 1 / 1;
-            background: #f0f9ff;
+            background: #f1f2f6;
             border-radius: 14px;
             display: flex;
             justify-content: center;
             align-items: center;
             font-size: 36px;
-            color: #7dd3fc;
+            color: #a4b0be;
             margin-bottom: 10px;
             overflow: hidden;
         }
@@ -135,7 +133,7 @@
 
         .footer-hint {
             font-size: 13px;
-            color: var(--text-blue);
+            color: #ff4757;
             font-weight: 600;
             margin-bottom: 10px;
             text-align: center;
@@ -170,7 +168,6 @@
             justify-content: space-between;
             align-items: center;
             box-sizing: border-box;
-            border: 2px solid #7dd3fc;
         }
 
         .modal-header {
@@ -190,7 +187,7 @@
             border-radius: 18px;
             overflow: hidden;
             box-shadow: inset 0 0 10px rgba(0,0,0,0.15);
-            background: #bae6fd;
+            background: #dcdde1;
         }
 
         .scratch-container img {
@@ -220,7 +217,7 @@
             font-size: 26px;
             font-weight: bold;
             color: #ffffff;
-            background: var(--accent);
+            background: #ff4757;
             width: 40px;
             height: 40px;
             border-radius: 50%;
@@ -228,7 +225,7 @@
             justify-content: center;
             align-items: center;
             cursor: pointer;
-            box-shadow: 0 4px 10px rgba(2, 132, 199, 0.3);
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
             border: 2px solid #ffffff;
             z-index: 10;
         }
@@ -250,7 +247,7 @@
         }
 
         .success-title {
-            color: #10b981;
+            color: #2ed573;
             font-size: 18px;
             font-weight: 800;
         }
@@ -260,12 +257,12 @@
             font-size: 19px;
             font-weight: 700;
             margin: 8px 0 12px 0;
-            background: #e0f2fe;
+            background: #fff0f3;
             padding: 10px 18px;
             border-radius: 30px;
             display: inline-block;
-            box-shadow: 0 4px 12px rgba(56, 189, 248, 0.15);
-            border: 1.5px solid #bae6fd;
+            box-shadow: 0 4px 12px rgba(255, 107, 129, 0.15);
+            border: 1.5px solid #ffccd5;
             letter-spacing: 0.3px;
             animation: bounceBounce 1.2s infinite ease-in-out;
         }
@@ -286,7 +283,7 @@
         }
 
         .next-btn {
-            background: linear-gradient(135deg, #38bdf8 0%, #0284c7 100%);
+            background: var(--accent);
             color: #fff;
             border: none;
             padding: 12px 20px;
@@ -294,13 +291,13 @@
             font-size: 15px;
             font-weight: 600;
             cursor: pointer;
-            box-shadow: 0 4px 12px rgba(2, 132, 199, 0.4);
+            box-shadow: 0 4px 12px rgba(255, 71, 87, 0.4);
             width: 100%;
-            transition: background 0.2s, transform 0.1s;
+            transition: background 0.2s;
         }
 
         .next-btn:active {
-            transform: scale(0.98);
+            background: #ff6b81;
         }
 
         /* ----- หน้า 2: หน้าอวยพรวันแม่ (โชว์ photo5.png เต็มหน้าจอ) ----- */
@@ -443,11 +440,11 @@
 
     function initCanvas() {
         ctx.globalCompositeOperation = 'source-over';
-        ctx.fillStyle = '#bae6fd';
+        ctx.fillStyle = '#dcdde1';
         ctx.fillRect(0, 0, canvas.width, canvas.height);
 
         let fontSize = Math.max(18, Math.floor(canvas.width * 0.065));
-        ctx.fillStyle = '#0369a1';
+        ctx.fillStyle = '#2f3542';
         ctx.font = `600 ${fontSize}px Prompt, sans-serif`;
         ctx.textAlign = 'center';
         ctx.textBaseline = 'middle';
